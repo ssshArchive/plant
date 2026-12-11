@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>松山高中校園植物輿圖</title>
+<meta name="description" content="臺北市立松山高中校園植物輿圖：點選校園地圖上的區域，認識各處的校園植物。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 26C6 12 16 5 28 4c-1 12-8 22-22 22z' fill='%232f6b3a'/%3E%3Cpath d='M6 26 20 12' stroke='%23f6f3ea' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#" aria-label="回首頁">
+      <svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C6 12 16 5 28 4c-1 12-8 22-22 22z"/><path class="vein" d="M6 26 20 12"/></svg>
+      <span>
+        <span class="brand-school">臺北市立松山高中</span>
+        <span class="brand-title">校園植物輿圖</span>
+      </span>
+    </a>
+    <form class="search" role="search" onsubmit="return false">
+      <label class="visually-hidden" for="q">搜尋植物</label>
+      <input id="q" type="search" placeholder="搜尋植物名稱、學名或科名" autocomplete="off">
+    </form>
+  </div>
+</header>
+
+<main id="app" class="wrap">
+  <p class="loading">資料載入中…</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span id="source-note"></span>
+    <a href="#all">全部植物一覽</a>
+  </div>
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
